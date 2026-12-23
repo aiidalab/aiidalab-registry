@@ -129,3 +129,6 @@ aiidalab-mlip:
 dl_poly:
   releases:
     - url: 'git+https://github.com/stfc/aiidalab-dlpoly.git@main:v0.2.0^..'
+cif2j:
+  releases:
+    - url: 'git+https://github.com/stfc/aiidalab-cif2j.git@main:'
